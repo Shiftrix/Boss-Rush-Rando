@@ -1,10 +1,11 @@
 
 
-// All bosses from each game, in order of;
-// Hollow Knight (ln 8-54)
+// All bosses from each game
 
+// Formatting - { name: "", game: "", img: ".png"},
 
 const bosses = [
+
     // Hollow Knight
     { name: "Absolute Radiance", game: "Hollow Knight", img: "bosses/hollowknight/absolute-radiance.png" },
     { name: "Broken Vessel", game: "Hollow Knight", img: "bosses/hollowknight/broken-vessel.png" },
@@ -53,4 +54,61 @@ const bosses = [
     { name: "Winged Nosk", game: "Hollow Knight", img: "bosses/hollowknight/winged-nosk.png" },
     { name: "Xero", game: "Hollow Knight", img: "bosses/hollowknight/xero.png" },
     { name: "Zote", game: "Hollow Knight", img: "bosses/hollowknight/zote.png" },
+
+    // Minecraft
+    { name: "Ender Dragon", game: "Minecraft", img: "bosses/minecraft/ender-dragon.png" },
+    { name: "Wither", game: "Minecraft", img: "bosses/minecraft/wither.png" },
+    { name: "Elder Guardian", game: "Minecraft", img: "bosses/minecraft/elder-guardian.png" },
+    { name: "Warden", game: "Minecraft", img: "bosses/minecraft/warden.png" },
+
+    // Silksong
+    { name: "Abersham The Insatiable", game: "Silksong", img: "bosses/silksong/abersham-the-insatiable.png"},
+    { name: "Bell Beast", game: "Silksong", img: "bosses/silksong/bell-beast.png"},
+    { name: "Bell Eater", game: "Silksong", img: "bosses/silksong/bell-eater.png"},
+    { name: "Broodmother", game: "Silksong", img: "bosses/silksong/broodmother.png"},
+    { name: "Captain Blueblood", game: "Silksong", img: "bosses/silksong/captain-blueblood.png"},
+    { name: "Clover Dancers", game: "Silksong", img: "bosses/silksong/clover-dancers.png"},
+    { name: "Cogwork Dancers", game: "Silksong", img: "bosses/silksong/cogwork-dancers.png"},
+    { name: "Crawfather", game: "Silksong", img: "bosses/silksong/crawfather.png"},
+    { name: "Crust King Khann", game: "Silksong", img: "bosses/silksong/crust-king-khann.png"},
+    { name: "Disgraced Chef Lugoli", game: "Silksong", img: "bosses/silksong/disgraced-chef-lugoli.png"},
+    { name: "Dreadclaw", game: "Silksong", img: "bosses/silksong/dreadclaw.png"},
+    { name: "Father of the Flame", game: "Silksong", img: "bosses/silksong/father-of-the-flame.png"},
+    { name: "First Sinner", game: "Silksong", img: "bosses/silksong/first-sinner.png"},
+    { name: "Forebrothers Signis & Gron", game: "Silksong", img: "bosses/silksong/forebrothers-signis-gron.png"},
+    { name: "Fourth Chorus", game: "Silksong", img: "bosses/silksong/fourth-chorus.png"},
+    { name: "Garmond & Zaza", game: "Silksong", img: "bosses/silksong/garmond-zaza.png"},
+    { name: "Grandmother Silk", game: "Silksong", img: "bosses/silksong/grandmother-silk.png"},
+    { name: "Great Conchflies", game: "Silksong", img: "bosses/silksong/great-conchflies.png"},
+    { name: "Groal The Great", game: "Silksong", img: "bosses/silksong/groal-the-great.png"},
+    { name: "Gurr The Outcast", game: "Silksong", img: "bosses/silksong/gurr-the-outcast.png"},
+    { name: "Lace (Deep Docks)", game: "Silksong", img: "bosses/silksong/lace-1.png"},
+    { name: "Lace (The Cradle)", game: "Silksong", img: "bosses/silksong/lace-2.png"},
+    { name: "Last Judge", game: "Silksong", img: "bosses/silksong/last-judge.png"},
+    { name: "Lost Garmond", game: "Silksong", img: "bosses/silksong/lost-garmond.png"},
+    { name: "Lost Lace", game: "Silksong", img: "bosses/silksong/lost-lace.png"},
+    { name: "Moorwing", game: "Silksong", img: "bosses/silksong/moorwing.png"},
+    { name: "Moss Mother", game: "Silksong", img: "bosses/silksong/moss-mother.png"},
+    { name: "Nyleth", game: "Silksong", img: "bosses/silksong/nyleth.png"},
+    { name: "Palestag", game: "Silksong", img: "bosses/silksong/palestag.png"},
+    { name: "Phantom", game: "Silksong", img: "bosses/silksong/phantom.png"},
+    { name: "Pinstress", game: "Silksong", img: "bosses/silksong/pinstress.png"},
+    { name: "Plasmalax", game: "Silksong", img: "bosses/silksong/plasmalax.png"},
+    { name: "Plasmidia", game: "Silksong", img: "bosses/silksong/plasmidia.png"},
+    { name: "Plasmified Zango", game: "Silksong", img: "bosses/silksong/plasmified-zango.png"},
+    { name: "Raging Conchfly", game: "Silksong", img: "bosses/silksong/raging-conchfly.png"},
+    { name: "Savage Beastfly", game: "Silksong", img: "bosses/silksong/savage-beastfly.png"},
+    { name: "Second Sentinel", game: "Silksong", img: "bosses/silksong/second-sentinel.png"},
+    { name: "Shakra", game: "Silksong", img: "bosses/silksong/shakra.png"},
+    { name: "Shrine Guardian Seth", game: "Silksong", img: "bosses/silksong/shrine-guardian-seth.png"},
+    { name: "Sister Splinter", game: "Silksong", img: "bosses/silksong/Sister Splinter.png"},
+    { name: "Skarrsinger Karmelita", game: "Silksong", img: "bosses/silksong/skarrsinger-karmelita.png"},
+    { name: "Skull Tyrant", game: "Silksong", img: "bosses/silksong/skull-tyrant.png"},
+    { name: "Summoned Saviour", game: "Silksong", img: "bosses/silksong/summoned-saviour.png"},
+    { name: "The Unravelled", game: "Silksong", img: "bosses/silksong/the-unravelled.png"},
+    { name: "Tormented Trobbio", game: "Silksong", img: "bosses/silksong/tormented-trobbio.png"},
+    { name: "Trobbio", game: "Silksong", img: "bosses/silksong/trobbio.png"},
+    { name: "Voltvyrm", game: "Silksong", img: "bosses/silksong/voltvyrm.png"},
+    { name: "Watcher at the Edge", game: "Silksong", img: "bosses/silksong/watcher-at-the-edge.png"},
+    { name: "Widow", game: "Silksong", img: "bosses/silksong/widow.png"},
 ];

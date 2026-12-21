@@ -19,6 +19,7 @@ Simple slot roll kinda system that picks 5 random bosses from tons of different 
  - Fill boss array
  - Filters
  - Click on boss to highlight it a dark green to be "done" 
+ - Add a difficulty rating
 
 
 # Finished To Do:

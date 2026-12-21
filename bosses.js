@@ -101,7 +101,7 @@ const bosses = [
     { name: "Second Sentinel", game: "Silksong", img: "bosses/silksong/second-sentinel.png"},
     { name: "Shakra", game: "Silksong", img: "bosses/silksong/shakra.png"},
     { name: "Shrine Guardian Seth", game: "Silksong", img: "bosses/silksong/shrine-guardian-seth.png"},
-    { name: "Sister Splinter", game: "Silksong", img: "bosses/silksong/Sister Splinter.png"},
+    { name: "Sister Splinter", game: "Silksong", img: "bosses/silksong/sister-splinter.png"},
     { name: "Skarrsinger Karmelita", game: "Silksong", img: "bosses/silksong/skarrsinger-karmelita.png"},
     { name: "Skull Tyrant", game: "Silksong", img: "bosses/silksong/skull-tyrant.png"},
     { name: "Summoned Saviour", game: "Silksong", img: "bosses/silksong/summoned-saviour.png"},

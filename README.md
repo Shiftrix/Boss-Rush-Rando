@@ -2,11 +2,11 @@ Simple slot roll kinda system that picks 5 random bosses from tons of different 
 
 # games included so far
  - Hollow Knight
+ - Minecraft
+ - Silksong
 
 # to be included
- - Minecraft
  - MEGABONK
- - Silksong
  - Nine Sols
  - Elden Ring
  - Cuphead

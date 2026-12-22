@@ -2,6 +2,17 @@ Simple slot roll kinda system that picks 5 random bosses from tons of different 
 
 feel free to suggest any i havnt added in my discord server https://discord.gg/aVUzDMMC
 
+## Contributing
+
+This is a casual fan project, but contributions are welcome. Feel free to fork the repo, make your changes on a branch, and open a pull request. I'll happily merge anything that fits the project
+(plus it saves me time LOL)
+
+If you're adding a game:
+- Put images in `bosses/<game>/`
+- Use lowercase-hyphen filenames (`broken-vessel.png`)
+- Add matching entries to `bosses.js`
+- No JS/CSS changes needed — the filter panel updates automatically.
+
 # Included;
  - Hollow Knight
  - Minecraft

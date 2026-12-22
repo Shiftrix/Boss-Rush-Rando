@@ -8,6 +8,7 @@ feel free to suggest any i havnt added in my discord server https://discord.gg/a
  - Silksong
  - Nine Sols
  - Pizza Tower
+ - Rayman Legends
 
 # games to be included
  - Elden Ring
@@ -18,7 +19,6 @@ feel free to suggest any i havnt added in my discord server https://discord.gg/a
  - Calamity
  - Zelda: Ocarina of Time
  - UCN
- - Rayman Legends
  - Haste
  - Pokemon Emerald
 

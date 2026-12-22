@@ -2,6 +2,10 @@
 
 // All bosses from each game
 
+// This should be really easy to edit, just add a new line at the bottom, the name and game is whats displayed
+// on the site, and the image is the location of the image for the boss, if u add a new game, itll automatically
+// be added to the filter. Have fun!
+
 // Formatting - { name: "", game: "", img: ".png"},
 
 const bosses = [
@@ -133,4 +137,19 @@ const bosses = [
     { name: "The Doise", game: "Pizza Tower", img: "bosses/pizzatower/the-doise.png"},
     { name: "The Noise", game: "Pizza Tower", img: "bosses/pizzatower/the-noise.png"},
     { name: "The Vigilante", game: "Pizza Tower", img: "bosses/pizzatower/the-vigilante.png"},
+
+    // Rayman Legends
+    { name: "Armored Toad", game: "Rayman Legends", img: "bosses/raymanlegends/armored-toad.png"},
+    { name: "Big Mama", game: "Rayman Legends", img: "bosses/raymanlegends/big-mama.png"},
+    { name: "Boss Bird", game: "Rayman Legends", img: "bosses/raymanlegends/boss-bird.png"},
+    { name: "Carnivora", game: "Rayman Legends", img: "bosses/raymanlegends/carnivora.png"},
+    { name: "Creveton", game: "Rayman Legends", img: "bosses/raymanlegends/creveton.png"},
+    { name: "El Luchador", game: "Rayman Legends", img: "bosses/raymanlegends/el-luchador.png"},
+    { name: "El Stomacho", game: "Rayman Legends", img: "bosses/raymanlegends/el-stomacho.png"},
+    { name: "Golem", game: "Rayman Legends", img: "bosses/raymanlegends/golem.png"},
+    { name: "Grunderbite", game: "Rayman Legends", img: "bosses/raymanlegends/grunderbite.png"},
+    { name: "Hades' Hand", game: "Rayman Legends", img: "bosses/raymanlegends/hades-hand.png"},
+    { name: "Mechanical Dragon", game: "Rayman Legends", img: "bosses/raymanlegends/mechanical-dragon.png"},
+    { name: "Mocking Bird", game: "Rayman Legends", img: "bosses/raymanlegends/mocking-bird.png"},
+    { name: "Murray", game: "Rayman Legends", img: "bosses/raymanlegends/murray.png"},
 ];

@@ -153,9 +153,6 @@ const bosses = [
     { name: "Mocking Bird", game: "Rayman Legends", img: "bosses/raymanlegends/mocking-bird.png"},
     { name: "Murray", game: "Rayman Legends", img: "bosses/raymanlegends/murray.png"},
 
-    // Vertex
-    { name: "End Boss", game: "Vertex", img: "bosses/vertex/end-boss.png"},
-
     // Binding Of Isaac
     { name: "???", game: "Binding of Isaac", img: "bosses/bindingofisaac/blue-baby.png" },
     { name: "Blastocyst", game: "Binding of Isaac", img: "bosses/bindingofisaac/blastocyst.png" },

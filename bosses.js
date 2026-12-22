@@ -152,4 +152,7 @@ const bosses = [
     { name: "Mechanical Dragon", game: "Rayman Legends", img: "bosses/raymanlegends/mechanical-dragon.png"},
     { name: "Mocking Bird", game: "Rayman Legends", img: "bosses/raymanlegends/mocking-bird.png"},
     { name: "Murray", game: "Rayman Legends", img: "bosses/raymanlegends/murray.png"},
+
+    // Vertex
+    { name: "End Boss", game: "Vertex", img: "bosses/vertex/end-boss.png"}
 ];

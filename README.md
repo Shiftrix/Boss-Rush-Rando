@@ -9,6 +9,7 @@ feel free to suggest any i havnt added in my discord server https://discord.gg/a
  - Nine Sols
  - Pizza Tower
  - Rayman Legends
+ - Vertex
 
 # games to be included
  - Elden Ring
@@ -24,7 +25,6 @@ feel free to suggest any i havnt added in my discord server https://discord.gg/a
 
 
 # To Do:
- - Click on boss to highlight it a dark green to be "done" 
  - More customization on amount of bosses to be rolled
 
 
@@ -33,3 +33,4 @@ feel free to suggest any i havnt added in my discord server https://discord.gg/a
  - Roll effect on each box, like a slot machine, land one after the other
  - Filters
  - Boss Array
+ - Click on boss to highlight it a dark green to be "done" 

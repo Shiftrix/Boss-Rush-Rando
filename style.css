@@ -74,6 +74,13 @@ background-color: #0a0a0a;
     color: #2ecc71;
 }
 
+.one-per-game-wrap {
+    padding-top: 8px;
+    border-top: 1px solid #2a2a2a;
+    margin-top: 4px;
+    font-size: 14px;
+}
+
 button {
     margin-top: 25px;
     background-color: #333;

@@ -36,11 +36,5 @@ feel free to suggest any i havnt added in my discord server https://discord.gg/a
 
 # To Do:
  - More customization on amount of bosses to be rolled
+ - Add "allow duplicates" filter
 
-
-# Finished To Do:
- - Make the boxes bigger and centered on the screen, its the only function of the website, gotta act like it
- - Roll effect on each box, like a slot machine, land one after the other
- - Filters
- - Boss Array
- - Click on boss to highlight it a dark green to be "done" 

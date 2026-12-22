@@ -161,7 +161,7 @@ const bosses = [
     { name: "Blastocyst", game: "Binding of Isaac", img: "bosses/bindingofisaac/blastocyst.png" },
     { name: "Blighted Ovum", game: "Binding of Isaac", img: "bosses/bindingofisaac/blighted-ovum.png" },
     { name: "Carrion Queen", game: "Binding of Isaac", img: "bosses/bindingofisaac/carrion-queen.png" },
-    { name: "The Chad", game: "Binding of Isaac", img: "bosses/bindingofisaac/chad.png" },
+    { name: "C.H.A.D", game: "Binding of Isaac", img: "bosses/bindingofisaac/chad.png" },
     { name: "Chub", game: "Binding of Isaac", img: "bosses/bindingofisaac/chub.png" },
     { name: "Conquest", game: "Binding of Isaac", img: "bosses/bindingofisaac/conquest.png" },
     { name: "Daddy Long Legs", game: "Binding of Isaac", img: "bosses/bindingofisaac/daddy-long-legs.png" },

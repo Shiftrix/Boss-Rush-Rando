@@ -5,6 +5,7 @@ const games = [...new Set(bosses.map(b => b.game))];
 const button = document.getElementById("roll");
 const filterToggle = document.getElementById("filter-toggle");
 const filterPanel = document.getElementById("filter-panel");
+const onePerGameToggle = document.getElementById("one-per-game");
 
 const SPIN_MS = 25;
 const FIRST_LAND = 1300;
@@ -57,8 +58,49 @@ function getActiveBosses() {
     return bosses.filter(boss => checked.includes(boss.game));
 }
 
+function shuffle(arr) {
+    const a = [...arr];
+    for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+    }
+    return a;
+}
+
 function pickFive() {
-    const pool = [...getActiveBosses()];
+    const active = getActiveBosses();
+    const onePerGame = document.getElementById("one-per-game").checked;
+
+    if (onePerGame) {
+        // Group active bosses by game
+        const byGame = new Map();
+        active.forEach(boss => {
+            if (!byGame.has(boss.game)) byGame.set(boss.game, []);
+            byGame.get(boss.game).push(boss);
+        });
+
+        const games = shuffle([...byGame.keys()]);
+        const picked = [];
+
+        // Pick one boss per game, up to 5 games
+        for (const game of games) {
+            if (picked.length >= 5) break;
+            const pool = byGame.get(game);
+            picked.push(pool[Math.floor(Math.random() * pool.length)]);
+        }
+
+        // If fewer than 5 games, top up with unique remaining bosses
+        while (picked.length < 5) {
+            const remaining = active.filter(b => !picked.includes(b));
+            if (remaining.length === 0) break;
+            picked.push(remaining[Math.floor(Math.random() * remaining.length)]);
+        }
+
+        return picked;
+    }
+
+    // Normal mode
+    const pool = [...active];
     const picked = [];
     const count = Math.min(5, pool.length);
     for (let i = 0; i < count; i++) {

@@ -111,4 +111,17 @@ const bosses = [
     { name: "Voltvyrm", game: "Silksong", img: "bosses/silksong/voltvyrm.png"},
     { name: "Watcher at the Edge", game: "Silksong", img: "bosses/silksong/watcher-at-the-edge.png"},
     { name: "Widow", game: "Silksong", img: "bosses/silksong/widow.png"},
+
+    // Nine Sols
+    { name: "Eigong", game: "Nine Sols", img: "bosses/ninesols/eigong.png" },
+    { name: "Goumang", game: "Nine Sols", img: "bosses/ninesols/goumang.png" },
+    { name: "Headless Xingtian", game: "Nine Sols", img: "bosses/ninesols/headless-xingtian.png" },
+    { name: "Ji", game: "Nine Sols", img: "bosses/ninesols/ji.png" },
+    { name: "Jiequan", game: "Nine Sols", img: "bosses/ninesols/jiequan.png" },
+    { name: "Kanghui", game: "Nine Sols", img: "bosses/ninesols/kanghui.png" },
+    { name: "Lady Ethereal", game: "Nine Sols", img: "bosses/ninesols/lady-ethereal.png" },
+    { name: "The Fengs", game: "Nine Sols", img: "bosses/ninesols/the-fengs.png" },
+    { name: "Xingtian", game: "Nine Sols", img: "bosses/ninesols/xingtian.png" },
+    { name: "Yanlao", game: "Nine Sols", img: "bosses/ninesols/yanlao.png" },
+    { name: "Yingzhao", game: "Nine Sols", img: "bosses/ninesols/yingzhao.png" },
 ];

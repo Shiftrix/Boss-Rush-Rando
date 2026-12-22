@@ -6,7 +6,6 @@ Simple slot roll kinda system that picks 5 random bosses from tons of different 
  - Silksong
 
 # to be included
- - MEGABONK
  - Nine Sols
  - Elden Ring
  - Cuphead

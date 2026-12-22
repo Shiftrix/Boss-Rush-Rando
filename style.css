@@ -216,3 +216,25 @@ button:disabled {
 #boss-count:focus {
     border-color: #555;
 }
+
+@keyframes land {
+    0% { transform: scale(1); border-color: #2a2a2a; }
+    40% { transform: scale(1.06); border-color: #fff; box-shadow: 0 0 20px rgba(255,255,255,0.4); }
+    100% { transform: scale(1); border-color: #2a2a2a; }
+}
+
+.slot.landed {
+    animation: land 0.35s ease-out;
+}
+
+@keyframes shake-slots {
+    0%, 100% { transform: translate(0, 0); }
+    20% {transform: translate(-3px, 2px); }
+    40% {transform: translate(3px, -2px); }
+    60% {transform: translate(-2px, -1px); }
+    80% {transform: translate(2px, 1px); }
+}
+
+.slots.shaking {
+    animation: shake-slots 0.15s;
+}

@@ -149,6 +149,8 @@ function pickN(count) {
 
 
 function roll() {
+    slotsContainer.classList.add("shaking");
+    setTimeout(() => slotsContainer.classList.remove("shaking"), 300);
     slots.forEach(slot => slot.classList.remove("done"));
     const active = getActiveBosses();
     if (active.length === 0) return;
@@ -166,6 +168,8 @@ function roll() {
             clearInterval(spinTimer);
             if (picked[i]) {
                 renderSlot(slot, picked[i]);
+                slot.classList.add("landed");
+                setTimeout(() => slot.classList.remove("landed"), 400);
             } else {
                 slot.innerHTML = '<p class ="empty">Not enough bosses</p>';
             }

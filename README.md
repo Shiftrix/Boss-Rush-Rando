@@ -43,7 +43,6 @@ If you're adding a game:
 
 
 # To Do:
- - More customization on amount of bosses to be rolled
  - Some SFX
  - Emphasis on rolls landing (particles? shake?)
 

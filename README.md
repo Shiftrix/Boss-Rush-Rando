@@ -24,6 +24,7 @@ If you're adding a game:
  - Undertale
  - Haste
  - Terraria
+ - Dewdrop Dynasty
 
 # Planned;
  - Elden Ring
@@ -33,7 +34,6 @@ If you're adding a game:
  - Cult of the Lamb
  - Ori and the Will of the Wisps
  - Deltarune
- - Dewdrop Dynasty
  - Brotato
  - Calamity
  - Bloodborne

@@ -272,4 +272,16 @@ const bosses = [
     { name: "The Twins", game: "Terraria", img: "bosses/terraria/the-twins.png" },
     { name: "Vortex Pillar", game: "Terraria", img: "bosses/terraria/vortex-pillar.png" },
     { name: "Wall of Flesh", game: "Terraria", img: "bosses/terraria/wall-of-flesh.png" },
+
+    // Dewdrop Dynasty
+    { name: "Bonsai Beetle", game: "Dewdrop Dynasty", img: "bosses/dewdropdynasty/bonsai-beetle.png" },
+    { name: "Cactadilla", game: "Dewdrop Dynasty", img: "bosses/dewdropdynasty/cactadilla.png" },
+    { name: "Doug Firno", game: "Dewdrop Dynasty", img: "bosses/dewdropdynasty/doug-firno.png" },
+    { name: "Formless", game: "Dewdrop Dynasty", img: "bosses/dewdropdynasty/formless.png" },
+    { name: "The Blight Wolves", game: "Dewdrop Dynasty", img: "bosses/dewdropdynasty/the-blight-wolves.png" },
+    { name: "The Twins", game: "Dewdrop Dynasty", img: "bosses/dewdropdynasty/the-twins.png" },
+    { name: "Tyrannolith", game: "Dewdrop Dynasty", img: "bosses/dewdropdynasty/tyrannolith.png" },
+    { name: "UFO", game: "Dewdrop Dynasty", img: "bosses/dewdropdynasty/ufo.png" },
+    { name: "Webulix", game: "Dewdrop Dynasty", img: "bosses/dewdropdynasty/webulix.png" },
+    { name: "Wizmos", game: "Dewdrop Dynasty", img: "bosses/dewdropdynasty/wizmos.png" },
 ];

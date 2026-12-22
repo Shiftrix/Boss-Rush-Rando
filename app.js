@@ -6,6 +6,7 @@ const button = document.getElementById("roll");
 const filterToggle = document.getElementById("filter-toggle");
 const filterPanel = document.getElementById("filter-panel");
 const onePerGameToggle = document.getElementById("one-per-game");
+const allowDupesToggle = document.getElementById("allow-dupes");
 
 const SPIN_MS = 25;
 const FIRST_LAND = 1300;
@@ -69,10 +70,11 @@ function shuffle(arr) {
 
 function pickFive() {
     const active = getActiveBosses();
-    const onePerGame = document.getElementById("one-per-game").checked;
+    const onePerGame = onePerGameToggle.checked;
+    const allowDupes = allowDupesToggle.checked;
 
     if (onePerGame) {
-        // Group active bosses by game
+        // Group by game
         const byGame = new Map();
         active.forEach(boss => {
             if (!byGame.has(boss.game)) byGame.set(boss.game, []);
@@ -89,17 +91,33 @@ function pickFive() {
             picked.push(pool[Math.floor(Math.random() * pool.length)]);
         }
 
-        // If fewer than 5 games, top up with unique remaining bosses
+        // Top up if fewer than 5 games
         while (picked.length < 5) {
-            const remaining = active.filter(b => !picked.includes(b));
-            if (remaining.length === 0) break;
-            picked.push(remaining[Math.floor(Math.random() * remaining.length)]);
+            if (allowDupes) {
+                // Any random active boss, even if already picked
+                picked.push(active[Math.floor(Math.random() * active.length)]);
+            } else {
+                // Only bosses not already picked
+                const remaining = active.filter(b => !picked.includes(b));
+                if (remaining.length === 0) break;
+                picked.push(remaining[Math.floor(Math.random() * remaining.length)]);
+            }
         }
 
         return picked;
     }
 
-    // Normal mode
+    // One-per-game OFF
+    if (allowDupes) {
+        // 5 random bosses with replacement
+        const picked = [];
+        for (let i = 0; i < 5; i++) {
+            picked.push(active[Math.floor(Math.random() * active.length)]);
+        }
+        return picked;
+    }
+
+    // Normal mode: 5 unique
     const pool = [...active];
     const picked = [];
     const count = Math.min(5, pool.length);

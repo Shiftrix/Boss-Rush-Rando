@@ -36,5 +36,4 @@ feel free to suggest any i havnt added in my discord server https://discord.gg/a
 
 # To Do:
  - More customization on amount of bosses to be rolled
- - Add "allow duplicates" filter
 

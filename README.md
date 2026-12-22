@@ -39,3 +39,11 @@ feel free to suggest any i havnt added in my discord server https://discord.gg/a
  - Some SFX
  - Emphasis on rolls landing (particles? shake?)
 
+
+## Disclaimer
+
+This is a non-commercial fan project. All boss images and names are the property
+of their respective game developers/publishers (Team Cherry, Toby Fox, Mojang, etc.)
+and are used here for fan/entertainment purposes only.
+I do not claim ownership of any of the game assets. If you are a rights holder
+and want something removed, contact me and I'll take it down.

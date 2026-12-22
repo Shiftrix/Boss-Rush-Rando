@@ -227,4 +227,16 @@ const bosses = [
     { name: "Toriel", game: "Undertale", img: "bosses/undertale/toriel.png" },
     { name: "Undyne", game: "Undertale", img: "bosses/undertale/undyne.png" },
     { name: "Undyne the Undying", game: "Undertale", img: "bosses/undertale/undyne-the-undying.png" },
+
+    // Haste
+    { name: "Jumper (Shard 1)", game: "Haste", img: "bosses/haste/jumper.png"},
+    { name: "Convoy (Shard 2)", game: "Haste", img: "bosses/haste/convoy.png"},
+    { name: "Jumper II (Shard 3)", game: "Haste", img: "bosses/haste/jumper-2.png"},
+    { name: "Snake (Shard 4)", game: "Haste", img: "bosses/haste/snake.png"},
+    { name: "Convoy II (Shard 5)", game: "Haste", img: "bosses/haste/convoy-2.png"},
+    { name: "Snake II (Shard 6)", game: "Haste", img: "bosses/haste/snake-2.png"},
+    { name: "Jumper III (Shard 7)", game: "Haste", img: "bosses/haste/jumper-3.png"},
+    { name: "Convoy III (Shard 8)", game: "Haste", img: "bosses/haste/convoy-3.png"},
+    { name: "Snake III (Shard 9)", game: "Haste", img: "bosses/haste/snake-3.png"},
+    { name: "The Final Machine", game: "Haste", img: "bosses/haste/the-final-machine.png"},
 ];

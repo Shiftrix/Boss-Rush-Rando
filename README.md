@@ -11,6 +11,8 @@ feel free to suggest any i havnt added in my discord server https://discord.gg/a
  - Rayman Legends
  - Vertex
  - Binding of isaac (Base Game)
+ - Undertale
+ - Haste
 
 # Planned;
  - Elden Ring
@@ -19,19 +21,15 @@ feel free to suggest any i havnt added in my discord server https://discord.gg/a
  - Blasphemous
  - Cult of the Lamb
  - Ori and the Will of the Wisps
- - Undertale
  - Deltarune
  - Dewdrop Dynasty
  - Brotato
  - Terraria
  - Calamity
- - Ratsukade
  - Bloodborne
  - Dark Souls III
  - Zelda: Ocarina of Time
  - Sekiro: Shadows Die Twice
- - Haste
- - Pokemon Emerald
 
 
 # To Do:

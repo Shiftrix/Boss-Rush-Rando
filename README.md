@@ -44,7 +44,6 @@ If you're adding a game:
 
 # To Do:
  - Some SFX
- - Emphasis on rolls landing (particles? shake?)
 
 
 ## Disclaimer

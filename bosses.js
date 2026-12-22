@@ -124,4 +124,13 @@ const bosses = [
     { name: "Xingtian", game: "Nine Sols", img: "bosses/ninesols/xingtian.png" },
     { name: "Yanlao", game: "Nine Sols", img: "bosses/ninesols/yanlao.png" },
     { name: "Yingzhao", game: "Nine Sols", img: "bosses/ninesols/yingzhao.png" },
+
+    // Pizza Tower
+    { name: "Fake Peppino", game: "Pizza Tower", img: "bosses/pizzatower/fake-peppino.png"},
+    { name: "Pepperman", game: "Pizza Tower", img: "bosses/pizzatower/pepperman.png"},
+    { name: "Pizzaface", game: "Pizza Tower", img: "bosses/pizzatower/pizzaface.png"},
+    { name: "Pizzahead", game: "Pizza Tower", img: "bosses/pizzatower/pizzahead.png"},
+    { name: "The Doise", game: "Pizza Tower", img: "bosses/pizzatower/the-doise.png"},
+    { name: "The Noise", game: "Pizza Tower", img: "bosses/pizzatower/the-noise.png"},
+    { name: "The Vigilante", game: "Pizza Tower", img: "bosses/pizzatower/the-vigilante.png"},
 ];

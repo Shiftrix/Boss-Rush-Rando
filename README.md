@@ -1,18 +1,21 @@
 Simple slot roll kinda system that picks 5 random bosses from tons of different games
 
+feel free to suggest any i havnt added in my discord server https://discord.gg/aVUzDMMC
+
 # games included so far
  - Hollow Knight
  - Minecraft
  - Silksong
-
-# to be included
  - Nine Sols
+ - Pizza Tower
+
+# games to be included
  - Elden Ring
  - Cuphead
  - Undertale
  - Deltarune
  - Terraria
- - Pizza Tower
+ - Calamity
  - Zelda: Ocarina of Time
  - UCN
  - Rayman Legends
@@ -21,11 +24,12 @@ Simple slot roll kinda system that picks 5 random bosses from tons of different 
 
 
 # To Do:
- - Fill boss array
- - Filters
  - Click on boss to highlight it a dark green to be "done" 
+ - More customization on amount of bosses to be rolled
 
 
 # Finished To Do:
  - Make the boxes bigger and centered on the screen, its the only function of the website, gotta act like it
  - Roll effect on each box, like a slot machine, land one after the other
+ - Filters
+ - Boss Array

@@ -20,7 +20,6 @@ If you're adding a game:
  - Nine Sols
  - Pizza Tower
  - Rayman Legends
- - Vertex
  - Binding of isaac (Base Game)
  - Undertale
  - Haste

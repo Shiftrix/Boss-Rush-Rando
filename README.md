@@ -11,15 +11,24 @@ feel free to suggest any i havnt added in my discord server https://discord.gg/a
  - Rayman Legends
  - Vertex
 
-# games to be included
+# games to be included (in no order)
  - Elden Ring
  - Cuphead
+ - Ultrakill
+ - Blasphemous
+ - Ori and the Will of the Wisps
  - Undertale
  - Deltarune
+ - Dewdrop Dynasty
+ - Brotato
  - Terraria
  - Calamity
+ - Ratsukade
+ - Bloodborne
+ - Dark Souls III
  - Zelda: Ocarina of Time
  - UCN
+ - Sekiro: Shadows Die Twice
  - Haste
  - Pokemon Emerald
 

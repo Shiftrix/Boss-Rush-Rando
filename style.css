@@ -57,6 +57,23 @@ background-color: #0a0a0a;
     justify-content: center;
 }
 
+.slot .empty {
+    color: #555;
+    font-size: 14px;
+    font-style: italic;
+    text-align: center;
+    padding: 0 10px;
+}
+
+.slot.done {
+    background: #0f1f15;
+    border-color: #2d5a3c;
+}
+
+.slot.done .boss {
+    color: #2ecc71;
+}
+
 button {
     margin-top: 25px;
     background-color: #333;
@@ -83,7 +100,7 @@ button:disabled {
 }
 
 .hidden {
-    display: none;
+    display: none !important;
 }
 
 #filter-panel {
@@ -119,4 +136,31 @@ button:disabled {
     display: flex;
     align-items: center;
     gap: 6px;
+}
+
+#filter-toggle.hamburger {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: transparent;
+    border: none;
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    z-index: 20;
+}
+
+#filter-toggle.hamburger span {
+    display: block;
+    width: 26px;
+    height: 3px;
+    background: #fff;
+    border-radius: 2px;
+    transition: background 0.15s;
+}
+
+#filter-toggle.hamburger:hover span {
+    background: #aaa;
 }

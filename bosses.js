@@ -6,7 +6,8 @@
 // on the site, and the image is the location of the image for the boss, if u add a new game, itll automatically
 // be added to the filter. Have fun!
 
-// Formatting - { name: "", game: "", img: ".png"},
+// Formatting - { name: "", game: "", img: "/bosses/<game>.png"},
+// Examples below
 
 const bosses = [
 

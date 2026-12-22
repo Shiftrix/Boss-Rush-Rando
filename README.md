@@ -23,6 +23,7 @@ If you're adding a game:
  - Binding of isaac (Base Game)
  - Undertale
  - Haste
+ - Terraria
 
 # Planned;
  - Elden Ring
@@ -34,7 +35,6 @@ If you're adding a game:
  - Deltarune
  - Dewdrop Dynasty
  - Brotato
- - Terraria
  - Calamity
  - Bloodborne
  - Dark Souls III

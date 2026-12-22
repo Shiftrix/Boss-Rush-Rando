@@ -53,6 +53,7 @@ background-color: #0a0a0a;
 .slots {
     display: flex;
     gap: 15px;
+    flex-wrap: wrap;
     align-items: center;
     justify-content: center;
 }
@@ -198,4 +199,20 @@ button:disabled {
     align-items: center;
     gap: 6px;
     cursor: pointer;
+}
+
+#boss-count {
+    width: 60px;
+    padding: 4px 8px;
+    font-family: inherit;
+    font-size: 14px;
+    background: #222;
+    color: #fff;
+    border: 2px solid #2a2a2a;
+    border-radius: 6px;
+    outline: none;
+}
+
+#boss-count:focus {
+    border-color: #555;
 }

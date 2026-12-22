@@ -33,17 +33,15 @@
                     <input type="checkbox" id="allow-dupes">
                     Allow duplicates
                 </label>
+                <label class="option-wrap">
+                    Bosses:
+                    <input id="boss-count" type="number" min="1" max="10" value="5">
+                </label>
             </div>
         </div>
 
-        <!-- 5 Boxes for the 5 Bosses -->
-        <div class="slots">
-            <div class="slot"></div>
-            <div class="slot"></div>
-            <div class="slot"></div>
-            <div class="slot"></div>
-            <div class="slot"></div>
-        </div>
+        <!-- Boss Boxes -->
+         <div class="slots" id="slots"></div>
 
         <button id="roll">Roll</button>
 

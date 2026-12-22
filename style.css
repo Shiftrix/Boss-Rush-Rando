@@ -104,9 +104,12 @@ button:disabled {
 }
 
 #filter-panel {
-    position: absolute;
-    top: 60px;
+    position: fixed;
+    top: 75px;
     right: 20px;
+    max-height: 70vh;
+    overflow-y: auto;
+    min-width: 340px;  
     background: #161616;
     border: 2px solid #2a2a2a;
     border-radius: 8px;
@@ -138,6 +141,8 @@ button:disabled {
     gap: 6px;
 }
 
+
+
 #filter-toggle.hamburger {
     position: fixed;
     top: 20px;
@@ -163,4 +168,10 @@ button:disabled {
 
 #filter-toggle.hamburger:hover span {
     background: #aaa;
+}
+
+#filter-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px 14px;
 }

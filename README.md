@@ -2,7 +2,7 @@ Simple slot roll kinda system that picks 5 random bosses from tons of different 
 
 feel free to suggest any i havnt added in my discord server https://discord.gg/aVUzDMMC
 
-# games included so far
+# Included;
  - Hollow Knight
  - Minecraft
  - Silksong
@@ -10,12 +10,14 @@ feel free to suggest any i havnt added in my discord server https://discord.gg/a
  - Pizza Tower
  - Rayman Legends
  - Vertex
+ - Binding of isaac (Base Game)
 
-# games to be included (in no order)
+# Planned;
  - Elden Ring
  - Cuphead
  - Ultrakill
  - Blasphemous
+ - Cult of the Lamb
  - Ori and the Will of the Wisps
  - Undertale
  - Deltarune
@@ -27,7 +29,6 @@ feel free to suggest any i havnt added in my discord server https://discord.gg/a
  - Bloodborne
  - Dark Souls III
  - Zelda: Ocarina of Time
- - UCN
  - Sekiro: Shadows Die Twice
  - Haste
  - Pokemon Emerald

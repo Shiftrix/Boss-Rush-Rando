@@ -213,4 +213,18 @@ const bosses = [
     { name: "Triachnid", game: "Binding of Isaac", img: "bosses/bindingofisaac/triachnid.png" },
     { name: "War", game: "Binding of Isaac", img: "bosses/bindingofisaac/war.png" },
     { name: "Widow", game: "Binding of Isaac", img: "bosses/bindingofisaac/widow.png" },
+
+    // Undertale
+    { name: "Asgore", game: "Undertale", img: "bosses/undertale/asgore.png" },
+    { name: "Asriel Dreemurr", game: "Undertale", img: "bosses/undertale/asriel-dreemurr.png" },
+    { name: "Mad Mew Mew", game: "Undertale", img: "bosses/undertale/mad-mew-mew.png" },
+    { name: "Mettaton EX", game: "Undertale", img: "bosses/undertale/mettaton-ex.png" },
+    { name: "Mettaton NEO", game: "Undertale", img: "bosses/undertale/mettaton-neo.png" },
+    { name: "Muffet", game: "Undertale", img: "bosses/undertale/muffet.png" },
+    { name: "Omega Flowey", game: "Undertale", img: "bosses/undertale/omega-flowey.png" },
+    { name: "Papyrus", game: "Undertale", img: "bosses/undertale/papyrus.png" },
+    { name: "Sans", game: "Undertale", img: "bosses/undertale/sans.png" },
+    { name: "Toriel", game: "Undertale", img: "bosses/undertale/toriel.png" },
+    { name: "Undyne", game: "Undertale", img: "bosses/undertale/undyne.png" },
+    { name: "Undyne the Undying", game: "Undertale", img: "bosses/undertale/undyne-the-undying.png" },
 ];

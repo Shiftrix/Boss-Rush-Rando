@@ -25,6 +25,7 @@ If you're adding a game:
  - Haste
  - Terraria
  - Dewdrop Dynasty
+ - Calamity
 
 # Planned;
  - Elden Ring
@@ -35,7 +36,6 @@ If you're adding a game:
  - Ori and the Will of the Wisps
  - Deltarune
  - Brotato
- - Calamity
  - Bloodborne
  - Dark Souls III
  - Zelda: Ocarina of Time

@@ -44,6 +44,7 @@ If you're adding a game:
 
 # To Do:
  - Some SFX
+ - "Modded Bosses" filter, allowing modded bosses from the games included to show up
 
 
 ## Disclaimer

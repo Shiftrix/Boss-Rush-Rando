@@ -45,6 +45,7 @@ If you're adding a game:
 # To Do:
  - Some SFX
  - "Modded Bosses" filter, allowing modded bosses from the games included to show up
+ - maybe a "high score" minigame where everytime u beat a boss, it gives you a new one, and u have to do as many as u can without dying
 
 
 ## Disclaimer
